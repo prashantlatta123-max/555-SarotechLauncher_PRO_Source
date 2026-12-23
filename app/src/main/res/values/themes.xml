@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SarotechLauncher" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/accent_default</item>
+    </style>
+
+    <style name="Theme.SarotechLauncher.Settings" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/bg_charcoal</item>
+        <item name="android:statusBarColor">@color/bg_charcoal</item>
+        <item name="android:navigationBarColor">@color/bg_charcoal</item>
+        <item name="colorPrimary">@color/accent_default</item>
+    </style>
+</resources>

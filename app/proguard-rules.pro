@@ -1,0 +1,2 @@
+-keep class com.sarotech.launcher.data.** { *; }
+-dontwarn kotlin.**
